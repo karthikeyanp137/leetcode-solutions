@@ -136,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/0001-two-sum) |
 | [0128-longest-consecutive-sequence](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/0128-longest-consecutive-sequence) |
+| [0146-lru-cache](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/0146-lru-cache) |
 | [0202-happy-number](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/0202-happy-number) |
 | [0383-ransom-note](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/0383-ransom-note) |
 | [0424-longest-repeating-character-replacement](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/0424-longest-repeating-character-replacement) |
@@ -235,6 +236,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/0146-lru-cache) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/0703-kth-largest-element-in-a-stream) |
 ## Binary Search Tree
 |  |
@@ -269,9 +271,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0061-rotate-list](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/0061-rotate-list) |
+| [0146-lru-cache](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/0146-lru-cache) |
 | [0328-odd-even-linked-list](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/0328-odd-even-linked-list) |
 ## Number Theory
 |  |
 | ------- |
 | [2614-prime-in-diagonal](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/2614-prime-in-diagonal) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/0146-lru-cache) |
 <!---LeetCode Topics End-->
