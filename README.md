@@ -161,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/0202-happy-number) |
 | [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/1304-find-n-unique-integers-sum-up-to-zero) |
+| [1317-convert-integer-to-the-sum-of-two-no-zero-integers](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/1317-convert-integer-to-the-sum-of-two-no-zero-integers) |
 | [2614-prime-in-diagonal](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/2614-prime-in-diagonal) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/3345-smallest-divisible-digit-product-i) |
 ## Enumeration
