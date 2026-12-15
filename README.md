@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0287-find-the-duplicate-number](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/0287-find-the-duplicate-number) |
 | [0354-russian-doll-envelopes](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/0354-russian-doll-envelopes) |
+| [0441-arranging-coins](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/0441-arranging-coins) |
 | [0704-binary-search](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/0704-binary-search) |
 ## Dynamic Programming
 |  |
@@ -160,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/0048-rotate-image) |
 | [0189-rotate-array](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/0202-happy-number) |
+| [0441-arranging-coins](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/0441-arranging-coins) |
 | [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/1304-find-n-unique-integers-sum-up-to-zero) |
 | [1317-convert-integer-to-the-sum-of-two-no-zero-integers](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/1317-convert-integer-to-the-sum-of-two-no-zero-integers) |
 | [2614-prime-in-diagonal](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/2614-prime-in-diagonal) |
