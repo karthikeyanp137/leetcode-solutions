@@ -74,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/0020-valid-parentheses) |
 | [0144-binary-tree-preorder-traversal](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/0144-binary-tree-preorder-traversal) |
+| [1021-remove-outermost-parentheses](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/1021-remove-outermost-parentheses) |
 ## Tree
 |  |
 | ------- |
@@ -147,11 +148,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0443-string-compression](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/0443-string-compression) |
 | [0567-permutation-in-string](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/0567-permutation-in-string) |
 | [0929-unique-email-addresses](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/0929-unique-email-addresses) |
+| [1021-remove-outermost-parentheses](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/1021-remove-outermost-parentheses) |
 | [1328-break-a-palindrome](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/1328-break-a-palindrome) |
 ## Bracket Sequences
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/0020-valid-parentheses) |
+| [1021-remove-outermost-parentheses](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/1021-remove-outermost-parentheses) |
 ## Prefix Sum
 |  |
 | ------- |
