@@ -147,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0443-string-compression](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/0443-string-compression) |
 | [0567-permutation-in-string](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/0567-permutation-in-string) |
 | [0929-unique-email-addresses](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/0929-unique-email-addresses) |
+| [1328-break-a-palindrome](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/1328-break-a-palindrome) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -222,6 +223,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/0011-container-with-most-water) |
 | [0134-gas-station](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/0134-gas-station) |
 | [0135-candy](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/0135-candy) |
+| [1328-break-a-palindrome](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/1328-break-a-palindrome) |
 ## Matrix
 |  |
 | ------- |
