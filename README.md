@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/0704-binary-search) |
 | [0733-flood-fill](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/0733-flood-fill) |
 | [0832-flipping-an-image](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/0832-flipping-an-image) |
+| [0881-boats-to-save-people](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/0881-boats-to-save-people) |
 | [0905-sort-array-by-parity](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/0905-sort-array-by-parity) |
 | [0929-unique-email-addresses](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/0929-unique-email-addresses) |
 | [0980-unique-paths-iii](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/0980-unique-paths-iii) |
@@ -67,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0354-russian-doll-envelopes](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/0354-russian-doll-envelopes) |
 | [0658-find-k-closest-elements](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/0658-find-k-closest-elements) |
+| [0881-boats-to-save-people](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/0881-boats-to-save-people) |
 | [0905-sort-array-by-parity](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/0905-sort-array-by-parity) |
 | [1331-rank-transform-of-an-array](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/1331-rank-transform-of-an-array) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
@@ -215,6 +217,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/0567-permutation-in-string) |
 | [0658-find-k-closest-elements](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/0658-find-k-closest-elements) |
 | [0832-flipping-an-image](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/0832-flipping-an-image) |
+| [0881-boats-to-save-people](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/0881-boats-to-save-people) |
 | [0905-sort-array-by-parity](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/0905-sort-array-by-parity) |
 ## Sliding Window
 |  |
@@ -229,6 +232,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/0011-container-with-most-water) |
 | [0134-gas-station](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/0134-gas-station) |
 | [0135-candy](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/0135-candy) |
+| [0881-boats-to-save-people](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/0881-boats-to-save-people) |
 | [1328-break-a-palindrome](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/1328-break-a-palindrome) |
 ## Matrix
 |  |
@@ -345,4 +349,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/0300-longest-increasing-subsequence) |
+## Timsort
+|  |
+| ------- |
+| [0881-boats-to-save-people](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/0881-boats-to-save-people) |
 <!---LeetCode Topics End-->
