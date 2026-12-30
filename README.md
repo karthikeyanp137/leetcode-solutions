@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/1304-find-n-unique-integers-sum-up-to-zero) |
 | [1313-decompress-run-length-encoded-list](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/1313-decompress-run-length-encoded-list) |
 | [1331-rank-transform-of-an-array](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/1331-rank-transform-of-an-array) |
+| [2108-find-first-palindromic-string-in-the-array](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2549-count-distinct-numbers-on-board](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/2549-count-distinct-numbers-on-board) |
 | [2614-prime-in-diagonal](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/2614-prime-in-diagonal) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
@@ -153,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0929-unique-email-addresses](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/0929-unique-email-addresses) |
 | [1021-remove-outermost-parentheses](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/1021-remove-outermost-parentheses) |
 | [1328-break-a-palindrome](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/1328-break-a-palindrome) |
+| [2108-find-first-palindromic-string-in-the-array](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/2108-find-first-palindromic-string-in-the-array) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -219,6 +221,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0832-flipping-an-image](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/0832-flipping-an-image) |
 | [0881-boats-to-save-people](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/0881-boats-to-save-people) |
 | [0905-sort-array-by-parity](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/0905-sort-array-by-parity) |
+| [2108-find-first-palindromic-string-in-the-array](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/2108-find-first-palindromic-string-in-the-array) |
 ## Sliding Window
 |  |
 | ------- |
