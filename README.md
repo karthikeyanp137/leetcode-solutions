@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1331-rank-transform-of-an-array](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/1331-rank-transform-of-an-array) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/2114-maximum-number-of-words-found-in-sentences) |
+| [2154-keep-multiplying-found-values-by-two](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2549-count-distinct-numbers-on-board](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/2549-count-distinct-numbers-on-board) |
 | [2614-prime-in-diagonal](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/2614-prime-in-diagonal) |
@@ -74,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0881-boats-to-save-people](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/0881-boats-to-save-people) |
 | [0905-sort-array-by-parity](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/0905-sort-array-by-parity) |
 | [1331-rank-transform-of-an-array](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/1331-rank-transform-of-an-array) |
+| [2154-keep-multiplying-found-values-by-two](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 ## Stack
 |  |
@@ -183,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/0567-permutation-in-string) |
 | [0929-unique-email-addresses](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/0929-unique-email-addresses) |
 | [1331-rank-transform-of-an-array](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/1331-rank-transform-of-an-array) |
+| [2154-keep-multiplying-found-values-by-two](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [2549-count-distinct-numbers-on-board](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/2549-count-distinct-numbers-on-board) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 ## Union-Find
@@ -257,6 +260,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0832-flipping-an-image](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/0832-flipping-an-image) |
+| [2154-keep-multiplying-found-values-by-two](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [2549-count-distinct-numbers-on-board](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/2549-count-distinct-numbers-on-board) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/3069-distribute-elements-into-two-arrays-i) |
 ## Backtracking
