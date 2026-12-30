@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1331-rank-transform-of-an-array](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/1331-rank-transform-of-an-array) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/2114-maximum-number-of-words-found-in-sentences) |
+| [2185-counting-words-with-a-given-prefix](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2549-count-distinct-numbers-on-board](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/2549-count-distinct-numbers-on-board) |
 | [2614-prime-in-diagonal](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/2614-prime-in-diagonal) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
@@ -157,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1328-break-a-palindrome](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/1328-break-a-palindrome) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/2114-maximum-number-of-words-found-in-sentences) |
+| [2185-counting-words-with-a-given-prefix](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/2185-counting-words-with-a-given-prefix) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -358,4 +360,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0881-boats-to-save-people](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/0881-boats-to-save-people) |
+## String Matching
+|  |
+| ------- |
+| [2185-counting-words-with-a-given-prefix](https://github.com/karthikeyanp137/leetcode-solutions/tree/master/2185-counting-words-with-a-given-prefix) |
 <!---LeetCode Topics End-->
